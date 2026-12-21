@@ -1,10 +1,12 @@
 ## Hi, I'm Revathi 👋
 
-M.Sc. Data Science student at **Hochschule Fulda**, Germany, with 2.7 years of industry experience building Python and SQL automation and data validation pipelines at Light & Wonder.
+I'm pursuing an M.Sc. in Data Science at Hochschule Fulda, Germany, with 2.7 years of industry experience at Light & Wonder, where I worked on Python- and SQL-based automation, software testing and data validation.
 
-I like data work that holds up: clean pipelines, automated tests, and results checked against official sources.
+I'm interested in building reliable, data-driven solutions — from preparing and validating datasets to developing analytical workflows and machine learning models.
 
-🔎 **Looking for a Working Student (Werkstudent) role** in Data Analytics, Business Intelligence or Data Engineering · Fulda / Frankfurt / remote
+🔎 **Looking for a A Working Student (Werkstudent) opportunity in Data Analytics, Business Intelligence, Data Engineering or Data Science.
+
+📍 Based in Germany · Open to relocation anywhere in Germany
 
 ### Featured projects
 
@@ -18,6 +20,17 @@ I like data work that holds up: clean pipelines, automated tests, and results ch
 **Data:** Python · SQL · pandas · DuckDB · dbt · Power BI · Tableau · Excel  
 **ML:** scikit-learn · XGBoost · TensorFlow · MLflow  
 **Engineering:** Git · Docker · FastAPI · Jira
+
+**Areas of Interest:**
+
+Data Analytics & Business Intelligence
+Data Engineering & ETL Pipelines
+Machine Learning & Applied Data Science
+Data Quality & Test Automation
+
+I value clean data, reproducible workflows and results that can be independently validated.
+
+
 
 ### Contact
 
